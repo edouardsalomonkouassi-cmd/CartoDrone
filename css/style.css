@@ -24,11 +24,116 @@
 
 
 /* ===== EN-TÊTE ET MENU ===== */
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap');
+*{
+  
+  box-sizing: border-box;
+  font-family: "Comfortaa", sans-serif;
 
+}
+header{
+  display : flex;
+  align-items: center;
+  justify-content: center;
+  gap: 200px;
+  width: 100%;
+}
+header a{
+  text-decoration: none;
+}
+nav ul{
+  display: flex;
+  list-style: none;
+  align-items: center;
+  gap: 20px;
+}
+nav ul a{
+  text-decoration: none;
+  padding: 10px; 
+  color : gray
+}
+nav ul a:hover{
+ 
+  transform: scale(2.0);
+  background-color: #E38341;
+  color: white;
+  border-radius: 10px;
+}
 
 /* ===== CONTENU ===== */
+body{
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-image: url(../images/backgroundBody.jpg);
+}
+.premiereSection{
+  width: 100%;
+  background-image: url(../images/backgroundPresentationAccueil.png);
+  background-size: cover;
+  height: 700px;
+  margin: 0;
+  padding: 0;
+}
+.mainAcceuil{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  width: 100%;
+}
+.mainAcceuil h1{
+  font-size: 133px;
+  color: white;
+}
+.mainAcceuil p{
+  font-size: 21px;
+  color: white;
+}
+.mainAcceuil button{
+  padding: 15px;
+  border-radius: 10px;
+  color : #E38341;
+}
+.mainAcceuil button a{
+  text-decoration: none;
+  color : #E38341;
+  font-weight: bold;
+  transition-duration: 0.5s;
+  transform: scale(2.0);
+}
+.secondSectionAccueil{
+  display: flex;
+}
+#sectionPaysan{
+  display: flex;
+  align-items: center;
+  background-color: #E38341;
+  text-align: start;
+  padding-left: 20px;
+  gap: 20px;
 
-
+}
+#sectionPaysan img{
+  padding-bottom: 0;
+  background-color: #E38341;
+}
+#sectionPaysanA{
+  display: flex;
+  flex-direction: column;
+}
+#bouttonSectionPaysanA{
+  display: flex;
+gap : 50px;
+}
+.troisiemeSectionAccueil h2{
+  padding: 25px;
+}
+.troisiemeSectionAccueil .b{
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
 /* ===== FORMULAIRES ===== */
 
 

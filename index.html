@@ -1,14 +1,17 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="CartoDrone : cartographie par drone d'une parcelle, fosse pédologique, analyses du sol et outil de recommandation de cultures.">
+  <meta name="description"
+    content="CartoDrone : cartographie par drone d'une parcelle, fosse pédologique, analyses du sol et outil de recommandation de cultures.">
   <title>Accueil — CartoDrone</title>
   <link rel="stylesheet" href="css/style.css">
   <script src="js/script.js" defer></script>
 </head>
+
 <body>
   <header>
     <a href="index.html">CartoDrone</a>
@@ -25,8 +28,39 @@
     </nav>
   </header>
 
-  <main>
-    <h1>CartoDrone</h1>
+  <main class="mainAcceuil">
+    <span class="premiereSection">
+      <h1>CartoDrone</h1>
+      <p>Conçu pour les étudiants et particuliers en quete de savoir sur l’agritech</p>
+      <button><a href="pages/cartographie.html">ALLONS-Y</a></button>
+    </span>
+
+    <section class="secondSectionAccueil">
+      <img src="images/imageDroneAccueil.png" width="561" height="340">
+      <div id="sectionPaysan">
+        <div id="sectionPaysanA">
+          <h2>Pourquoi ce projet ?</h2>
+          <p>De l'observation par drone à l'analyse des horizons du sol, cette plateforme interactive initie les futurs
+            agronomes au diagnostic pédologique moderne afin de traduire des données complexes en recommandations
+            concrètes et rentables pour les agriculteurs.</p>
+          <div id="bouttonSectionPaysanA">
+            <button><a href="pages/a-propos.html">En savoir plus</a></button>
+            <button><a href="pages/contact.html">Contactez-nous !</a></button>
+          </div>
+        </div>
+        <img src="images/imagePaysan.png" width="316" height="316">
+      </div>
+    </section>
+
+    <section class="troisiemeSectionAccueil">
+      <h2>Disciplines impliquées</h2>
+      <div class="b">
+        <a href="pages/cartographie.html"><img src="images/imageGlobeAccueil.png"></a>
+        <a href="pages/fosse.html"><img src="images/imageTerreAccueil.png"></a>
+        <a href="pages/analyses.html"><img src="images/imageMicroscopeAcceuil.png"></a>
+      </div>
+    </section>
+
 
     <!-- TODO :
       Présentez le projet et son intérêt : à quoi sert ce site, pour qui
@@ -37,7 +71,44 @@
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <section>
+
+      <div class="footerSection1">
+        <p><b>CartoDrone</b> <br> Notre économie repose sur l'agriculture</p>
+        <icon></icon>
+      </div>
+
+      <div class="footerSection2">
+        <ul> Nos liens
+            <li><a href="index.html" aria-current="page">Accueil</a></li>
+            <li><a href="pages/cartographie.html">Cartographie</a></li>
+            <li><a href="pages/fosse.html">Fosse pédologique</a></li>
+            <li><a href="pages/analyses.html">Analyses du sol</a></li>
+            <li><a href="pages/recommandation.html">Recommandation</a></li>
+            <li><a href="pages/a-propos.html">À propos</a></li>
+            <li><a href="pages/contact.html">Contact</a></li>
+          </ul>
+      </div>
+      
+      <div class="footerSection3">
+        <ul> Nos services
+            <li><a href="pages/contact.html">Cartographie de terrain</a></li>
+            <li><a href="pages/contact.html">Etude de sol</a></li>
+            <li><a href="pages/contact.html">Analyse de sol</a></li>
+            <li><a href="pages/contact.html">Conseil agricoles</a></li>
+      </ul>
+      </div>
+       
+      <div class="footerSection4">
+         <ul> Contactez-nous
+            <li><a href="tel">(+225) 07 105 251 41 <br> (+225) 05 009 112 62</a></li>
+            <li><a href="Mailto: edouardsalomon@gmail.com">edouarsalomonkouassi@gmail.com</a></li>
+            <li><a href="pages/contact.html">Adresse</a></li> 
+      </ul>
+      </div>
+    </section>
+    <p>CartoDrone · Brief 3 · Décembre 2026 · Salomon KOUASSI</p>
   </footer>
 </body>
+
 </html>
