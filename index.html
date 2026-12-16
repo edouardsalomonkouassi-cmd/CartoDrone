@@ -9,6 +9,7 @@
     content="CartoDrone : cartographie par drone d'une parcelle, fosse pédologique, analyses du sol et outil de recommandation de cultures.">
   <title>Accueil — CartoDrone</title>
   <link rel="stylesheet" href="css/style.css">
+  <script src="https://kit.fontawesome.com/41703c6ff3.js" crossorigin="anonymous"></script>
   <script src="js/script.js" defer></script>
 </head>
 
@@ -29,11 +30,11 @@
   </header>
 
   <main class="mainAcceuil">
-    <span class="premiereSection">
+    <div class="premiereSection">
       <h1>CartoDrone</h1>
-      <p>Conçu pour les étudiants et particuliers en quete de savoir sur l’agritech</p>
-      <button><a href="pages/cartographie.html">ALLONS-Y</a></button>
-    </span>
+      <p>Conçu pour les étudiants et particuliers en quete de savoir sur l’agritech</p><br>
+      <a href="pages/cartographie.html"><button class="btn-section1">ALLONS-Y</button></a>
+    </div>
 
     <section class="secondSectionAccueil">
       <img src="images/imageDroneAccueil.png" width="561" height="340">
@@ -44,8 +45,8 @@
             agronomes au diagnostic pédologique moderne afin de traduire des données complexes en recommandations
             concrètes et rentables pour les agriculteurs.</p>
           <div id="bouttonSectionPaysanA">
-            <button><a href="pages/a-propos.html">En savoir plus</a></button>
-            <button><a href="pages/contact.html">Contactez-nous !</a></button>
+            <a href="pages/a-propos.html"><button class="btn-1">En savoir plus →</button></a>
+            <a href="pages/contact.html"><button class="btn-2">Contactez-nous !</button></a>
           </div>
         </div>
         <img src="images/imagePaysan.png" width="316" height="316">
@@ -54,10 +55,30 @@
 
     <section class="troisiemeSectionAccueil">
       <h2>Disciplines impliquées</h2>
+
       <div class="b">
-        <a href="pages/cartographie.html"><img src="images/imageGlobeAccueil.png"></a>
-        <a href="pages/fosse.html"><img src="images/imageTerreAccueil.png"></a>
-        <a href="pages/analyses.html"><img src="images/imageMicroscopeAcceuil.png"></a>
+
+        <div class="b1">
+          <a href="pages/cartographie.html"><img class="image1" src="images/imageGlobeAccueil.png" width="422" height="452"></a>
+          <p>LA CARTOGRAPHIE
+            <a href="pages/cartographie.html"><img id="icon1" src="images/icone.jpg" width="40" height="40"></a> 
+          </p>
+        </div>
+
+        <div class="b2">
+          <a href="pages/fosse.html"><img class="image2" src="images/imageTerreAcceuil.jpg" width="422" height="452"></a>
+          <p>LA PEDOLOGIE
+           <a href="pages/cartographie.html"><img id="icon2" src="images/icon.jpeg" width="40" height="40"></a> 
+          </p>
+        </div >
+        
+       <div class="b3"> 
+        <a href="pages/analyses.html"><img class="image3" src="images/imageMicroscopeAcceuil.jpg" width="422" height="452"></a>
+        <p>L'ANALYSE
+          <a href="pages/analyses.html"><img id="icon3" src="images/icone.jpg" width="40" height="40"></a> 
+        </p>
+        </div>
+
       </div>
     </section>
 
@@ -71,10 +92,11 @@
   </main>
 
   <footer>
-    <section>
+    <section class="footerSection">
 
       <div class="footerSection1">
-        <p><b>CartoDrone</b> <br> Notre économie repose sur l'agriculture</p>
+        <p>
+          <span>CartoDrone </span><br> Notre économie repose sur l'agriculture</p>
         <icon></icon>
       </div>
 
