@@ -1,14 +1,17 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Cartographier une parcelle agricole avec un drone et un GPS : planification de la mission, collecte et traitement des données.">
+  <meta name="description"
+    content="Cartographier une parcelle agricole avec un drone et un GPS : planification de la mission, collecte et traitement des données.">
   <title>Cartographie — CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
 </head>
+
 <body>
   <header>
     <a href="../index.html">CartoDrone</a>
@@ -26,7 +29,123 @@
   </header>
 
   <main>
-    <h1>Cartographie de la parcelle par drone</h1>
+    <section class="premiereSectionCarto">
+
+      <div class="headerCarto1">
+        <h1>Cartographie de la parcelle par drone</h1>
+      </div>
+
+      <div class="mainCarto1">
+        <h2>C'est quoi la cartographie ?</h2>
+        <p>La cartographie est l'ensemble des sciences, techniques et arts permettant de concevoir, réaliser, diffuser
+          et analyser des cartes pour représenter un espace ou des données . Elle consiste généralement à traduire un
+          espace réel et courbe (comme la Terre) sur un support plan et réduit, à l'aide d'une échelle, de symboles et
+          de conventions. La cartographie sert avant tout à visualiser et analyser des données géographiques pour
+          faciliter l'orientation, la navigation et la compréhension d'un territoire. Elle constitue un outil
+          indispensable d'aide à la décision pour aménager l'espace, gérer les ressources agricoles ou naturelles et
+          planifier des infrastructures. Enfin, elle permet de suivre l'évolution d'un environnement dans le temps et de
+          prévenir les risques naturels ou sanitaires en rendant visibles des phénomènes complexes.</p>
+        <a href="xxx"><button id="boutonCarto1">Lire plus</button></a>
+      </div>
+
+    </section>
+
+    <section class="deuxiemeSectionCarto">
+      <h2>LA MISSION DE VOL : DRONE ET GPS</h2>
+
+      <div class="conteneurMainCarto2">
+
+        <span class="imagesCarto2">
+          <img id="imageCarto2a" src="../images/droneCarto.jpeg" width="470px" height="262" alt="image de drone">
+          <img id="imageCarto2b" src="../images/fondVideo.jpg" width="470px" height="262" alt="xxx">
+        </span>
+
+        <span class="mainCarto2">
+
+          <ol><strong>PLANIFICATION DE LA MISSION DE VOL</strong>
+            <br>
+            <li>Préparer la mission dans QGIS</li>
+            <li>A partir d’une map definir les limites du site a importer </li>
+            <li>Faire une lever au GPS : Contour, Fosse, Points d’appui/ Balises</li>
+            <li>Choisir la Hauteur de vol </li>
+            <li>Régler le recouvrement et la vitesse de vol</li>
+            <li>Tracer la mission « Survey » dans QGroundControl</li>
+            <li>Météo et zone vérifiées</li>
+
+          </ol>
+
+          <ol><strong>REALISATION DE LA MISSION DE VOL</strong>
+            <br>
+            <li>Voler et contrôler la qualité des images</li>
+            <li>Drone toujours à vue</li>
+            <li>Surveiller batterie et signal</li>
+            <li>Prêt à reprendre la main (retour auto)</li>
+            <li>Noter l'heure et la météo</li>
+
+          </ol>
+
+          <ol><strong>LA COLLECTE DE DONNEES</strong>
+            <br>
+            <li>Compter les photos, rejeter les floues</li>
+            <li>Vérifier les coordonnées (EXIF)</li>
+            <li>Sauvegarder 2 copies du fichier</li>
+            <li>Ramasser les cibles</li>
+
+          </ol>
+
+        </span>
+
+      </div>
+
+
+
+    </section>
+
+    <section class="troisiemeSectionCarto">
+      <span>
+        <div class="mainCarto3">
+          <b>Besoin de cartographier votre parcelle ?</b><br>
+          <p>Ne cultivez plus à l'aveugle : confiez-moi l'analyse de vos sols pour révéler le plein potentiel de vos
+            parcelles et optimiser vos rendements dès aujourd'hui.</p>
+          <a href="contact.html"><button id="boutonMainCarto3">Contactez-nous !</button></a>
+        </div>
+
+        <img class="imag" src="../images/imageCarte.png" alt="xxx">
+      </span>
+
+
+    </section>
+
+    <section class="quatriemeSectionCarto">
+      <h2>TRAITEMENT DES DONNEES COLLECTEES</h2>
+      <span class="mainSection4a">
+        <ol>
+          <li>Importer les fichiers (photos + GCP) : Charger les images du drone et les coordonnées GPS des points de
+            contrôle au sol.</li>
+          <li>Aligner les photos : Relier les points communs entre les images pour reconstituer la position des prises
+            de
+            vue.</li>
+          <li>Densifier le nuage 3D : Générer des millions de points en 3D pour reproduire fidèlement le relief du
+            terrain.</li>
+            <li>Modéliser : Transformer le nuage de points en une surface continue texturée (maillage 3D ou modèle de
+            terrain).</li>
+          <li>Générer l'orthomosaïque et le rapport qualité : Assembler les photos en une carte géoréférencée précise et
+            éditer le bilan technique du traitement.</li>
+        </ol>
+        <img src="../images/fondVideo.jpg" width="470px" height="262" alt="xxx">
+        <a href="xxx"><button>En savoir plus</button></a>
+        </span>
+      </span>
+
+      
+
+
+
+    </section>
+
+    <section class="cinquiemeSectionCarto">
+      <h2>Carte réalisée</h2>
+    </section>
 
     <!-- TODO :
       Expliquez comment la parcelle a été cartographiée avec un drone et un GPS :
@@ -37,7 +156,46 @@
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+    <section class="footerSection">
+
+      <div class="footerSection1">
+        <p>
+          <span>CartoDrone </span><br> Notre économie repose sur l'agriculture
+        </p>
+        <icon></icon>
+      </div>
+
+      <div class="footerSection2">
+        <ul> Nos liens
+          <li><a href="index.html" aria-current="page">Accueil</a></li>
+          <li><a href="pages/cartographie.html">Cartographie</a></li>
+          <li><a href="pages/fosse.html">Fosse pédologique</a></li>
+          <li><a href="pages/analyses.html">Analyses du sol</a></li>
+          <li><a href="pages/recommandation.html">Recommandation</a></li>
+          <li><a href="pages/a-propos.html">À propos</a></li>
+          <li><a href="pages/contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footerSection3">
+        <ul> Nos services
+          <li><a href="pages/contact.html">Cartographie de terrain</a></li>
+          <li><a href="pages/contact.html">Etude de sol</a></li>
+          <li><a href="pages/contact.html">Analyse de sol</a></li>
+          <li><a href="pages/contact.html">Conseil agricoles</a></li>
+        </ul>
+      </div>
+
+      <div class="footerSection4">
+        <ul> Contactez-nous
+          <li><a href="tel">(+225) 07 105 251 41 <br> (+225) 05 009 112 62</a></li>
+          <li><a href="Mailto: edouardsalomon@gmail.com">edouarsalomonkouassi@gmail.com</a></li>
+          <li><a href="pages/contact.html">Adresse</a></li>
+        </ul>
+      </div>
+    </section>
+    <p>CartoDrone · Brief 3 · Décembre 2026 · Salomon KOUASSI</p>
   </footer>
 </body>
+
 </html>

@@ -320,6 +320,194 @@ gap : 50px;
   box-shadow: 10px 5px 5px gray;
 }
 
+
+
+
+/*Page de Cartographie*/
+
+
+.premiereSectionCarto .headerCarto1{
+  background-image: url(../images/backgroundHeaderCarto.avif);
+  width: 100%;
+  height: 370px;
+  text-align: center;
+  align-content: center;
+  font-size: 30px;
+
+}
+
+.premiereSectionCarto .mainCarto1{
+  display: flex;
+  flex-wrap: wrap;
+  background-color: #E38341;
+  width: 100%;
+  padding: 30px 30px 60px 30px;
+  position: relative;
+}
+
+.premiereSectionCarto .mainCarto1 h2{
+  width: 30%;
+  padding: 30px;
+  align-self: center;
+}
+
+.premiereSectionCarto .mainCarto1 p{
+  width: 70%;
+  line-height: 1.3;
+}
+
+.premiereSectionCarto .mainCarto1 #boutonCarto1{
+  position: absolute;
+  right:0;
+  bottom:0;
+  margin-right : 50px;
+  margin-bottom: 20px ;
+  padding: 15px;
+  background-color: #19BC64;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+.premiereSectionCarto .mainCarto1 #boutonCarto1:hover{
+  transform: scale(1.2);
+  background-color: #fff;
+  font-size: 15px;
+  color:#19BC64;
+  font-weight: bold;
+}
+
+.deuxiemeSectionCarto h2{
+  text-align: center;
+  margin: 70px;
+  color:#E38341;
+}
+
+.conteneurMainCarto2{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  width: 100%;
+  padding: 40px 20px 40px 20px;
+
+}
+.imagesCarto2{
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  width: 50%;
+  align-items: center;
+}
+.imagesCarto2 #imageCarto2a{
+  border-radius: 20px;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.conteneurMainCarto2 .mainCarto2{
+  line-height: 1.5;
+  width: 50%;
+  padding-top: 20px;
+}
+
+.troisiemeSectionCarto{
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  padding: 20px;
+
+}
+.troisiemeSectionCarto span{
+  display: flex;
+  flex-wrap: wrap;
+  background-color: #544040;
+  max-width: 1270px;
+  min-height: 282px;
+  justify-content: center;
+  padding: 10px;
+  border-radius: 30px;
+  align-items: center;
+  text-align: center;
+  border-bottom: solid 30px #E38341 ;
+}
+
+.troisiemeSectionCarto .mainCarto3{
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+  width: 70%;
+  line-height: 1.5;
+  
+}
+
+.troisiemeSectionCarto .mainCarto3 #boutonMainCarto3{
+  cursor: pointer;
+  padding: 20px;
+  text-decoration: none;
+  margin-top: 10px;
+  transition: 0.2s;
+  border-radius: 20px;
+}
+#boutonMainCarto3:hover{
+  transform: scale(1.2);
+  background-color: #E38341;
+  color: #fff;
+}
+.troisiemeSectionCarto span .imag{
+  max-width: 100%;
+  box-sizing: border-box;
+  
+}
+
+.quatriemeSectionCarto{
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  justify-content: center;
+}
+.quatriemeSectionCarto h2{
+  text-align: center;
+  padding: 50px;
+  color:#E38341;
+}
+.mainSection4a{
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  
+  line-height: 1.8;
+  
+  align-items: center;
+  position: relative;
+  margin-bottom: 100px;
+ 
+  
+}
+.mainSection4a ol{
+  width: 50%;
+}
+
+.mainSection4a button{
+  padding: 15px;
+  color: white;
+  background-color: #19BC64;
+  transition: 0.4s;
+  border-radius: 20px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  margin-bottom: -50px;
+  margin-left: 380px;
+
+}
+.mainSection4a button:hover{
+transform: scale(1.2);
+background-color: #fff;
+color: #19BC64;
+font-size: 15px;
+
+}
+
 /*.troisiemeSectionAccueil .:hover{
   transition: 0.7s;
   transform: scale(1.05);
