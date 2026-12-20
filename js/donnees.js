@@ -39,7 +39,7 @@ const analyseSol = {
 // puis passez aVerifier à false. La validité des informations est évaluée.
 const besoinsCultures = [
   {
-    id: "mais",                      // texte : identifiant unique, minuscules, sans accent ni espace
+    id: "1",                      // texte : identifiant unique, minuscules, sans accent ni espace
     nom: "Maïs",                     // texte : nom affiché
     nomScientifique: "Zea mays",     // texte
     rendementVise: 4,                // nombre : rendement visé, en tonnes de grain par hectare (t/ha)
@@ -51,6 +51,65 @@ const besoinsCultures = [
     matiereOrganiqueMin: 2,          // nombre : matière organique minimale, en %
     textures: ["sablo-limoneuse", "limoneuse", "limono-argileuse"], // textures favorables
     aVerifier: true,                 // booléen : passez à false une fois les valeurs vérifiées
+    source: "À compléter (fiche technique, cours AG4…)" // texte : d'où viennent ces valeurs
+  },
+  {
+    id: "2",                      // texte : identifiant unique, minuscules, sans accent ni espace
+    nom: "Tomate",                     // texte : nom affiché
+    nomScientifique: "Solanum lycopersicum",     // texte
+    rendementVise: 25,                // nombre : rendement visé, en tonnes de grain par hectare (t/ha)
+    phMin: 5.5,                      // nombre : pH minimal toléré
+    phMax: 7.0,                      // nombre : pH maximal toléré
+    azote: 120,                      // nombre : besoin en azote, en kg N/ha
+    phosphore: 90,                   // nombre : besoin en phosphore, en kg P2O5/ha
+    potassium: 180,                   // nombre : besoin en potassium, en kg K2O/ha
+    matiereOrganiqueMin: 2.5,          // nombre : matière organique minimale, en %
+    textures: ["sablo-limoneuse", "limoneuse", "limono-argileuse"], // textures favorables
+    aVerifier: false,                 // booléen : passez à false une fois les valeurs vérifiées
+    source: "Fiche technioqeu CNRA : Bien cultuver la tomate en Côte d'Ivoire (fondio et al)"  },
+   {
+    id: "3",                      // texte : identifiant unique, minuscules, sans accent ni espace
+    nom: "Manioc",                     // texte : nom affiché
+    nomScientifique: "Manihot esculenta",     // texte
+    rendementVise: 25,                // nombre : rendement visé, en tonnes de grain par hectare (t/ha)
+    phMin: 5.5,                      // nombre : pH minimal toléré
+    phMax: 6.5,                      // nombre : pH maximal toléré
+    azote: 80,                      // nombre : besoin en azote, en kg N/ha
+    phosphore: 50,                   // nombre : besoin en phosphore, en kg P2O5/ha
+    potassium: 100,                   // nombre : besoin en potassium, en kg K2O/ha
+    matiereOrganiqueMin: 2,          // nombre : matière organique minimale, en %
+    textures: ["sablo-limoneuse", "limoneuse", "limono-argileuse"], // textures favorables
+    aVerifier: false,                 // booléen : passez à false une fois les valeurs vérifiées
+    source: "Fiche technique CNRA : Bien cultiver le manioc en Côte d'Ivoire (N'Zué & Zohouri)" // texte : d'où viennent ces valeurs
+  },
+   {
+    id: "4",                      // texte : identifiant unique, minuscules, sans accent ni espace
+    nom: "Riz",                     // texte : nom affiché
+    nomScientifique: "Oryza sativa",     // texte
+    rendementVise: 5.5,                // nombre : rendement visé, en tonnes de grain par hectare (t/ha)
+    phMin: 5.5,                      // nombre : pH minimal toléré
+    phMax: 7.0,                      // nombre : pH maximal toléré
+    azote: 100,                      // nombre : besoin en azote, en kg N/ha
+    phosphore: 30,                   // nombre : besoin en phosphore, en kg P2O5/ha
+    potassium: 30,                   // nombre : besoin en potassium, en kg K2O/ha
+    matiereOrganiqueMin: 2.0,          // nombre : matière organique minimale, en %
+    textures: ["argileuse", "argilo-limoneuse", "limono-argileuse"], // textures favorables
+    aVerifier: false,                 // booléen : passez à false une fois les valeurs vérifiées
+    source: "CNRA / ANADER - Réferentiel riziculrure irrigué (Périmetre de Yamoussoukro)" // texte : d'où viennent ces valeurs
+  },
+   {
+    id: "5",                      // texte : identifiant unique, minuscules, sans accent ni espace
+    nom: "Igname",                     // texte : nom affiché
+    nomScientifique: "Dioscorea spp",     // texte
+    rendementVise: 15,                // nombre : rendement visé, en tonnes de grain par hectare (t/ha)
+    phMin: 5.5,                      // nombre : pH minimal toléré
+    phMax: 6.5,                      // nombre : pH maximal toléré
+    azote: 80,                      // nombre : besoin en azote, en kg N/ha
+    phosphore: 30,                   // nombre : besoin en phosphore, en kg P2O5/ha
+    potassium: 90,                   // nombre : besoin en potassium, en kg K2O/ha
+    matiereOrganiqueMin: 2.0,          // nombre : matière organique minimale, en %
+    textures: ["sablo-limoneuse", "limoneuse", "sablo-limoneuse"], // textures favorables
+    aVerifier: false,                 // booléen : passez à false une fois les valeurs vérifiées
     source: "À compléter (fiche technique, cours AG4…)" // texte : d'où viennent ces valeurs
   }
 

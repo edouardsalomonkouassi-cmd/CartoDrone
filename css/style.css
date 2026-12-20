@@ -57,7 +57,7 @@ header nav ul{
   list-style: none;
   align-items: center;
   justify-content: space-between;
-  width: 60;
+  width: 60px;
   padding-right: 150px;
   gap: 30px;
 }
@@ -158,7 +158,7 @@ body{
 }
 #sectionPaysan img:hover{
   transition: 2s;
-  transform:translateX();
+  ;
 }
 #sectionPaysanA{
   display: flex;
@@ -618,6 +618,11 @@ font-size: 15px;
   display:flex;
   gap: 30px;
   padding-bottom: 50px;
+  justify-content: center;
+}
+.galerieFosse1{
+  display: flex;
+
 }
 .imagesFosse1{
   display: flex;
@@ -654,7 +659,7 @@ font-size: 15px;
 .callToAction #boutonMainFosse{
   padding: 15px;
   color:#E38341;
-  font-size: bold;
+  font-weight: bold;
   border-radius: 20px;
   transition: 0.4s;
 }
@@ -666,7 +671,7 @@ font-size: 15px;
 }
 .publicité .imag{
   position: absolute;
-  bottom: -1;
+  bottom: -1px;
   padding-bottom: 55px;
   right: 0;
 }
@@ -844,6 +849,19 @@ font-size: 15px;
   align-content: center;
   font-size: 30px;
   color: #fff;
+}
+.titreContact{
+    background-image: url(../images/backgroundContact.jpg);
+  background-size: cover;
+  width: 100%;
+  height: 370px;
+  text-align: center;
+  align-content: center;
+  font-size: 30px;
+  color: white;
+  margin : 0;
+  font-size: 50px;
+
 }
 /* ===== FORMULAIRES ===== */
 
