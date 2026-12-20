@@ -87,11 +87,14 @@ body{
 .premiereSection{
  
   width: 100%;
-  background-image: url(../images/backgroundPresentationAccueil.png);
+  background-image: url(../images/backgroundApropos.jpg);
   background-size: cover;
-  height: 700px;
-  margin: 0;
+  height: 600px;
+  margin-bottom: 50px;
   padding-top: 20px;
+
+  border-bottom: solid 20px #544040;
+
   
 }
 .mainAcceuil{
@@ -111,7 +114,7 @@ body{
   color: white;
 }
 .mainAcceuil .btn-section1{
-  padding: 25px 100px 25px 100px;
+  padding: 25px 50px 25px 50px;
   border-radius: 10px;
   background-color: #fff;
   cursor: pointer;
@@ -123,7 +126,7 @@ body{
   transition: 0.5s;
   background-color: #E38341;
   color: #fff;
-  font-size: 25px;
+  font-size: 18px;
 }
 .mainAcceuil .btn-section1 a{
   text-decoration: none;
@@ -134,6 +137,7 @@ body{
 .secondSectionAccueil{
   display: flex;
   width: 100%;
+  border-bottom: solid 20px #544040;
 }
 
 #sectionPaysan{
@@ -143,18 +147,23 @@ body{
   text-align: start;
   padding-left: 20px;
   gap: 20px;
+  position:relative;
 }
 #sectionPaysan img{
+  position: absolute;
   padding-bottom: 0;
   background-color: #E38341;
+  bottom:0;
+  right: 0;
 }
 #sectionPaysan img:hover{
   transition: 2s;
-  transform: rotate(360deg);
+  transform:translateX();
 }
 #sectionPaysanA{
   display: flex;
   flex-direction: column;
+  max-width: 70%;
 }
 #bouttonSectionPaysanA{
   display: flex;
@@ -183,6 +192,7 @@ gap : 50px;
 }
 .troisiemeSectionAccueil h2{
   padding: 25px;
+  color: #E38341;
 }
 .troisiemeSectionAccueil .b{
   display: flex;
@@ -282,6 +292,7 @@ gap : 50px;
   right: 0;
   margin-right: 30px;
   margin-bottom: 30px;
+  border-radius: 100%;
 }
 #icon2:hover{
   transition: 0.5s;
@@ -357,6 +368,7 @@ gap : 50px;
   padding: 30px 30px 60px 30px;
   position: relative;
   border-bottom: solid 15px #544040;
+  color: #fff;
 }
 
 .premiereSectionCarto .mainCarto1 h2{
@@ -544,6 +556,7 @@ font-size: 15px;
   padding: 30px 30px 60px 30px;
   position: relative;
   border-bottom: solid 15px #544040;
+  color: #fff;
 }
 
 .mainFosse1 h2{
@@ -683,6 +696,7 @@ font-size: 15px;
   padding: 30px 30px 60px 30px;
   position: relative;
   border-bottom: solid 15px #544040;
+  color: #fff;
 }
 
 .mainAnalyse1 h2{
@@ -725,7 +739,7 @@ font-size: 15px;
   justify-content: space-around;
 }
 .deuxiemeSectionAnalyse h2{
- text-align: center;
+  text-align: center;
   margin: 70px;
   color:#E38341;
 }
@@ -733,7 +747,7 @@ font-size: 15px;
   display: flex;
   gap: 50px;
   line-height: 1.7;
-  max-width: 1200px;
+  max-width: 1100px;
   margin-bottom: 150px;
 }
 
@@ -822,7 +836,7 @@ font-size: 15px;
  
 }
 .headerApropos1{
- background-image: url(../images/backgroundApropos.jpg);
+ background-image: url(../images/backgroundAccueil2.jpg);
   background-size: cover;
   width: 100%;
   height: 370px;
@@ -838,9 +852,7 @@ font-size: 15px;
 footer{
   background-color: #E38341;
 }
-footer p{
-   text-align: center;
-}
+
 .footerSection{
   display: flex;
   justify-content: center;
@@ -853,6 +865,7 @@ footer p{
   padding-top: 45px;
 }
 .footerSection1{
+  
   align-self: center;
   padding-bottom: 55px;
 }
@@ -890,5 +903,38 @@ footer p{
   color: white;
   line-height: 2;
 }
-
+.iconFooter{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+#iconFacebook{
+  transition: 0.4s;
+}
+#iconFacebook:hover{
+  cursor: pointer;
+  transform: scale(1.3);
+}
+#iconWhatsapp{
+  transition: 0.4s;
+}
+#iconWhatsapp:hover{
+  cursor: pointer;
+  transform: scale(1.3);
+}
+#iconMail{
+  transition: 0.4s;
+}
+#iconMail:hover{
+  cursor: pointer;
+  transform: scale(1.3);
+}
+#iconTwitter{
+  margin-bottom: 6px;
+  transition: 0.4s;
+}
+#iconTwitter:hover{
+  cursor: pointer;
+  transform: scale(1.3);
+}
 /* ===== RESPONSIVE ===== */
